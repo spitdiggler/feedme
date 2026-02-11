@@ -1,0 +1,5 @@
+{
+  "name": "FEED ME - Meal Planner",
+  "description": "A comprehensive meal preference profiling and weekly meal plan generation tool with admin dashboards and CSV import capabilities.",
+  "requestFramePermissions": []
+}
